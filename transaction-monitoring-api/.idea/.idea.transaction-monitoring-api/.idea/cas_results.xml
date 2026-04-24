@@ -1,0 +1,976 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.bridgecrew.services.ResultsService">
+    <option name="categories">
+      <map>
+        <entry key="IAC">
+          <value>
+            <list>
+              <option value="da8b2a06-f3f1-4611-93c4-1e28ddb5d19d" />
+              <option value="9ccd7626-0c5a-4454-a540-757178b58e94" />
+              <option value="24288d57-1e75-43dd-93b5-259fbc8decf9" />
+            </list>
+          </value>
+        </entry>
+        <entry key="SCA">
+          <value>
+            <list />
+          </value>
+        </entry>
+        <entry key="SECRETS">
+          <value>
+            <list />
+          </value>
+        </entry>
+        <entry key="LICENSES">
+          <value>
+            <list />
+          </value>
+        </entry>
+        <entry key="WEAKNESSES">
+          <value>
+            <list />
+          </value>
+        </entry>
+        <entry key="OSS">
+          <value>
+            <list />
+          </value>
+        </entry>
+        <entry key="UNCATEGORIZED">
+          <value>
+            <list />
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="files">
+      <map>
+        <entry key="$PROJECT_DIR$/../frontend/Dockerfile">
+          <value>
+            <list>
+              <option value="9ccd7626-0c5a-4454-a540-757178b58e94" />
+              <option value="24288d57-1e75-43dd-93b5-259fbc8decf9" />
+            </list>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/Dockerfile">
+          <value>
+            <list>
+              <option value="da8b2a06-f3f1-4611-93c4-1e28ddb5d19d" />
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="results">
+      <map>
+        <entry key="24288d57-1e75-43dd-93b5-259fbc8decf9">
+          <value>
+            <ScanResult>
+              <option name="codeAnnotation">
+                <map>
+                  <entry key="1">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="1" />
+                        <option name="text" value="FROM node:20-alpine" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="2">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="2" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="3">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="3" />
+                        <option name="text" value="WORKDIR /app" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="4">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="4" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="5">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="5" />
+                        <option name="text" value="ARG VITE_API_TARGET=http://localhost:8080" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="6">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="6" />
+                        <option name="text" value="ENV VITE_API_TARGET=$VITE_API_TARGET" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="7">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="7" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="8">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="8" />
+                        <option name="text" value="COPY package.json ./" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="9">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="9" />
+                        <option name="text" value="RUN npm install" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="10">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="10" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="11">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="11" />
+                        <option name="text" value="COPY . ." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="12">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="12" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="13">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="13" />
+                        <option name="text" value="EXPOSE 3000" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="14">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="14" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="15">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="15" />
+                        <option name="text" value="CMD [&quot;npm&quot;, &quot;run&quot;, &quot;dev&quot;, &quot;--&quot;, &quot;--host&quot;, &quot;0.0.0.0&quot;]" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+              <option name="documentation" value="https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-a-user-for-the-container-has-been-created" />
+              <option name="originalResult" value="{&quot;check_id&quot;:&quot;CKV_DOCKER_3&quot;,&quot;bc_check_id&quot;:&quot;BC_DKR_3&quot;,&quot;check_name&quot;:&quot;Ensure that a user for the container has been created&quot;,&quot;code_block&quot;:[[1,&quot;FROM node:20-alpine\n&quot;],[2,&quot;\n&quot;],[3,&quot;WORKDIR /app\n&quot;],[4,&quot;\n&quot;],[5,&quot;ARG VITE_API_TARGET=http://localhost:8080\n&quot;],[6,&quot;ENV VITE_API_TARGET=$VITE_API_TARGET\n&quot;],[7,&quot;\n&quot;],[8,&quot;COPY package.json ./\n&quot;],[9,&quot;RUN npm install\n&quot;],[10,&quot;\n&quot;],[11,&quot;COPY . .\n&quot;],[12,&quot;\n&quot;],[13,&quot;EXPOSE 3000\n&quot;],[14,&quot;\n&quot;],[15,&quot;CMD [\&quot;npm\&quot;, \&quot;run\&quot;, \&quot;dev\&quot;, \&quot;--\&quot;, \&quot;--host\&quot;, \&quot;0.0.0.0\&quot;]&quot;]],&quot;file_abs_path&quot;:&quot;/Users/donprecious/Desktop/projects/interviews/hazonholding/frontend/Dockerfile&quot;,&quot;repo_file_path&quot;:&quot;/frontend/Dockerfile&quot;,&quot;file_line_range&quot;:[1,15],&quot;guideline&quot;:&quot;https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-a-user-for-the-container-has-been-created&quot;,&quot;resource&quot;:&quot;/Users/donprecious/Desktop/projects/interviews/hazonholding/frontend/Dockerfile.&quot;,&quot;description&quot;:null,&quot;short_description&quot;:null,&quot;check_result&quot;:{&quot;evaluated_keys&quot;:null,&quot;inspected_key&quot;:&quot;&quot;}}" />
+              <option name="platformCheckId" value="BC_DKR_3" />
+              <option name="suppressible" value="true" />
+              <option name="id" value="24288d57-1e75-43dd-93b5-259fbc8decf9" />
+              <option name="category" value="IAC" />
+              <option name="framework" value="DOCKERFILE" />
+              <option name="checkId" value="CKV_DOCKER_3" />
+              <option name="checkName" value="Ensure that a user for the container has been created" />
+              <option name="resultName" value="Ensure that a user for the container has been created" />
+              <option name="popupTitle" value="Ensure that a user for the container has been created" />
+              <option name="resource" value="$PROJECT_DIR$/../frontend/Dockerfile." />
+              <option name="lineRange">
+                <Range>
+                  <option name="end" value="15" />
+                  <option name="start" value="1" />
+                </Range>
+              </option>
+              <option name="fileDetails">
+                <ScanResultFileDetails>
+                  <option name="absolutePath" value="$PROJECT_DIR$/../frontend/Dockerfile" />
+                  <option name="relativePath" value="$PROJECT_DIR$/../frontend/Dockerfile" />
+                  <option name="fileName" value="Dockerfile" />
+                  <option name="extension" value="" />
+                </ScanResultFileDetails>
+              </option>
+            </ScanResult>
+          </value>
+        </entry>
+        <entry key="9ccd7626-0c5a-4454-a540-757178b58e94">
+          <value>
+            <ScanResult>
+              <option name="codeAnnotation">
+                <map>
+                  <entry key="1">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="1" />
+                        <option name="text" value="FROM node:20-alpine" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="2">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="2" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="3">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="3" />
+                        <option name="text" value="WORKDIR /app" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="4">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="4" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="5">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="5" />
+                        <option name="text" value="ARG VITE_API_TARGET=http://localhost:8080" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="6">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="6" />
+                        <option name="text" value="ENV VITE_API_TARGET=$VITE_API_TARGET" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="7">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="7" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="8">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="8" />
+                        <option name="text" value="COPY package.json ./" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="9">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="9" />
+                        <option name="text" value="RUN npm install" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="10">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="10" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="11">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="11" />
+                        <option name="text" value="COPY . ." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="12">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="12" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="13">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="13" />
+                        <option name="text" value="EXPOSE 3000" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="14">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="14" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="15">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="15" />
+                        <option name="text" value="CMD [&quot;npm&quot;, &quot;run&quot;, &quot;dev&quot;, &quot;--&quot;, &quot;--host&quot;, &quot;0.0.0.0&quot;]" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+              <option name="documentation" value="https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-healthcheck-instructions-have-been-added-to-container-images" />
+              <option name="originalResult" value="{&quot;check_id&quot;:&quot;CKV_DOCKER_2&quot;,&quot;bc_check_id&quot;:&quot;BC_DKR_2&quot;,&quot;check_name&quot;:&quot;Ensure that HEALTHCHECK instructions have been added to container images&quot;,&quot;code_block&quot;:[[1,&quot;FROM node:20-alpine\n&quot;],[2,&quot;\n&quot;],[3,&quot;WORKDIR /app\n&quot;],[4,&quot;\n&quot;],[5,&quot;ARG VITE_API_TARGET=http://localhost:8080\n&quot;],[6,&quot;ENV VITE_API_TARGET=$VITE_API_TARGET\n&quot;],[7,&quot;\n&quot;],[8,&quot;COPY package.json ./\n&quot;],[9,&quot;RUN npm install\n&quot;],[10,&quot;\n&quot;],[11,&quot;COPY . .\n&quot;],[12,&quot;\n&quot;],[13,&quot;EXPOSE 3000\n&quot;],[14,&quot;\n&quot;],[15,&quot;CMD [\&quot;npm\&quot;, \&quot;run\&quot;, \&quot;dev\&quot;, \&quot;--\&quot;, \&quot;--host\&quot;, \&quot;0.0.0.0\&quot;]&quot;]],&quot;file_abs_path&quot;:&quot;/Users/donprecious/Desktop/projects/interviews/hazonholding/frontend/Dockerfile&quot;,&quot;repo_file_path&quot;:&quot;/frontend/Dockerfile&quot;,&quot;file_line_range&quot;:[1,15],&quot;guideline&quot;:&quot;https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-healthcheck-instructions-have-been-added-to-container-images&quot;,&quot;resource&quot;:&quot;/Users/donprecious/Desktop/projects/interviews/hazonholding/frontend/Dockerfile.&quot;,&quot;description&quot;:null,&quot;short_description&quot;:null,&quot;check_result&quot;:{&quot;evaluated_keys&quot;:null,&quot;inspected_key&quot;:&quot;&quot;}}" />
+              <option name="platformCheckId" value="BC_DKR_2" />
+              <option name="suppressible" value="true" />
+              <option name="id" value="9ccd7626-0c5a-4454-a540-757178b58e94" />
+              <option name="category" value="IAC" />
+              <option name="framework" value="DOCKERFILE" />
+              <option name="checkId" value="CKV_DOCKER_2" />
+              <option name="checkName" value="Ensure that HEALTHCHECK instructions have been added to container images" />
+              <option name="resultName" value="Ensure that HEALTHCHECK instructions have been added to container images" />
+              <option name="popupTitle" value="Ensure that HEALTHCHECK instructions have been added to container images" />
+              <option name="resource" value="$PROJECT_DIR$/../frontend/Dockerfile." />
+              <option name="lineRange">
+                <Range>
+                  <option name="end" value="15" />
+                  <option name="start" value="1" />
+                </Range>
+              </option>
+              <option name="fileDetails">
+                <ScanResultFileDetails>
+                  <option name="absolutePath" value="$PROJECT_DIR$/../frontend/Dockerfile" />
+                  <option name="relativePath" value="$PROJECT_DIR$/../frontend/Dockerfile" />
+                  <option name="fileName" value="Dockerfile" />
+                  <option name="extension" value="" />
+                </ScanResultFileDetails>
+              </option>
+            </ScanResult>
+          </value>
+        </entry>
+        <entry key="da8b2a06-f3f1-4611-93c4-1e28ddb5d19d">
+          <value>
+            <ScanResult>
+              <option name="codeAnnotation">
+                <map>
+                  <entry key="1">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="1" />
+                        <option name="text" value="# syntax=docker/dockerfile:1.7" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="2">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="2" />
+                        <option name="text" value="#" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="3">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="3" />
+                        <option name="text" value="# Multi-stage image for the transaction-monitoring Web API (.NET 10)." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="4">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="4" />
+                        <option name="text" value="# Build context is expected to be the repository root (where this file lives)" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="5">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="5" />
+                        <option name="text" value="# so that Directory.Build.props, Directory.Packages.props and global.json —" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="6">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="6" />
+                        <option name="text" value="# all required by `dotnet restore` — are visible to the build stage." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="7">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="7" />
+                        <option name="text" value="#" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="8">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="8" />
+                        <option name="text" value="#   docker build -t transaction-monitoring-api ." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="9">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="9" />
+                        <option name="text" value="#   docker run --rm -p 8080:8080 \" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="10">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="10" />
+                        <option name="text" value="#       -e ConnectionStrings__transaction_monitoring_apiDb=&quot;Host=host.docker.internal;Port=5432;Database=transaction_monitoring_apiDb;Username=admin;Password=password;&quot; \" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="11">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="11" />
+                        <option name="text" value="#       transaction-monitoring-api" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="12">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="12" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="13">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="13" />
+                        <option name="text" value="ARG DOTNET_VERSION=10.0" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="14">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="14" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="15">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="15" />
+                        <option name="text" value="# ---------- build ----------------------------------------------------------" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="16">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="16" />
+                        <option name="text" value="FROM mcr.microsoft.com/dotnet/sdk:${DOTNET_VERSION} AS build" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="17">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="17" />
+                        <option name="text" value="ARG BUILD_CONFIGURATION=Release" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="18">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="18" />
+                        <option name="text" value="WORKDIR /src" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="19">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="19" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="20">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="20" />
+                        <option name="text" value="# Copy the files `dotnet restore` needs *first* so that the restore layer can be" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="21">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="21" />
+                        <option name="text" value="# cached across source-only changes. Every project that participates in the" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="22">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="22" />
+                        <option name="text" value="# Web project's dependency graph is listed here." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="23">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="23" />
+                        <option name="text" value="COPY global.json Directory.Build.props Directory.Packages.props ./" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="24">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="24" />
+                        <option name="text" value="COPY src/Shared/Shared.csproj                   src/Shared/" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="25">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="25" />
+                        <option name="text" value="COPY src/Domain/Domain.csproj                   src/Domain/" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="26">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="26" />
+                        <option name="text" value="COPY src/Application/Application.csproj         src/Application/" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="27">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="27" />
+                        <option name="text" value="COPY src/Infrastructure/Infrastructure.csproj   src/Infrastructure/" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="28">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="28" />
+                        <option name="text" value="COPY src/ServiceDefaults/ServiceDefaults.csproj src/ServiceDefaults/" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="29">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="29" />
+                        <option name="text" value="COPY src/Web/Web.csproj                         src/Web/" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="30">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="30" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="31">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="31" />
+                        <option name="text" value="RUN dotnet restore src/Web/Web.csproj" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="32">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="32" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="33">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="33" />
+                        <option name="text" value="# Now pull in the rest of the source and publish a framework-dependent build." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="34">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="34" />
+                        <option name="text" value="# Self-contained publishing is avoided so we benefit from the slim runtime image." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="35">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="35" />
+                        <option name="text" value="COPY src/ src/" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="36">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="36" />
+                        <option name="text" value="RUN dotnet publish src/Web/Web.csproj \" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="37">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="37" />
+                        <option name="text" value="    --configuration ${BUILD_CONFIGURATION} \" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="38">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="38" />
+                        <option name="text" value="    --no-restore \" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="39">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="39" />
+                        <option name="text" value="    --output /app/publish \" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="40">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="40" />
+                        <option name="text" value="    /p:UseAppHost=false" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="41">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="41" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="42">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="42" />
+                        <option name="text" value="# ---------- runtime --------------------------------------------------------" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="43">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="43" />
+                        <option name="text" value="FROM mcr.microsoft.com/dotnet/aspnet:${DOTNET_VERSION} AS runtime" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="44">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="44" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="45">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="45" />
+                        <option name="text" value="# Run as the pre-baked non-root user shipped in the aspnet image." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="46">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="46" />
+                        <option name="text" value="USER $APP_UID" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="47">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="47" />
+                        <option name="text" value="WORKDIR /app" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="48">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="48" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="49">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="49" />
+                        <option name="text" value="# Kestrel listens on 8080 by default in .NET 8+ container images; make it" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="50">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="50" />
+                        <option name="text" value="# explicit so the contract is visible to orchestrators." />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="51">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="51" />
+                        <option name="text" value="ENV ASPNETCORE_HTTP_PORTS=8080 \" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="52">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="52" />
+                        <option name="text" value="    ASPNETCORE_ENVIRONMENT=Production \" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="53">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="53" />
+                        <option name="text" value="    DOTNET_RUNNING_IN_CONTAINER=true" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="54">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="54" />
+                        <option name="text" value="EXPOSE 8080" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="55">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="55" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="56">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="56" />
+                        <option name="text" value="COPY --from=build /app/publish ./" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="57">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="57" />
+                        <option name="text" value="" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                  <entry key="58">
+                    <value>
+                      <ScanResultCodeAnnotation>
+                        <option name="row" value="58" />
+                        <option name="text" value="ENTRYPOINT [&quot;dotnet&quot;, &quot;transaction_monitoring_api.Web.dll&quot;]" />
+                        <option name="displayType" value="INFO" />
+                      </ScanResultCodeAnnotation>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+              <option name="documentation" value="https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-healthcheck-instructions-have-been-added-to-container-images" />
+              <option name="originalResult" value="{&quot;check_id&quot;:&quot;CKV_DOCKER_2&quot;,&quot;bc_check_id&quot;:&quot;BC_DKR_2&quot;,&quot;check_name&quot;:&quot;Ensure that HEALTHCHECK instructions have been added to container images&quot;,&quot;code_block&quot;:[[1,&quot;# syntax=docker/dockerfile:1.7\n&quot;],[2,&quot;#\n&quot;],[3,&quot;# Multi-stage image for the transaction-monitoring Web API (.NET 10).\n&quot;],[4,&quot;# Build context is expected to be the repository root (where this file lives)\n&quot;],[5,&quot;# so that Directory.Build.props, Directory.Packages.props and global.json —\n&quot;],[6,&quot;# all required by `dotnet restore` — are visible to the build stage.\n&quot;],[7,&quot;#\n&quot;],[8,&quot;#   docker build -t transaction-monitoring-api .\n&quot;],[9,&quot;#   docker run --rm -p 8080:8080 \\\n&quot;],[10,&quot;#       -e ConnectionStrings__transaction_monitoring_apiDb=\&quot;Host=host.docker.internal;Port=5432;Database=transaction_monitoring_apiDb;Username=admin;Password=password;\&quot; \\\n&quot;],[11,&quot;#       transaction-monitoring-api\n&quot;],[12,&quot;\n&quot;],[13,&quot;ARG DOTNET_VERSION=10.0\n&quot;],[14,&quot;\n&quot;],[15,&quot;# ---------- build ----------------------------------------------------------\n&quot;],[16,&quot;FROM mcr.microsoft.com/dotnet/sdk:${DOTNET_VERSION} AS build\n&quot;],[17,&quot;ARG BUILD_CONFIGURATION=Release\n&quot;],[18,&quot;WORKDIR /src\n&quot;],[19,&quot;\n&quot;],[20,&quot;# Copy the files `dotnet restore` needs *first* so that the restore layer can be\n&quot;],[21,&quot;# cached across source-only changes. Every project that participates in the\n&quot;],[22,&quot;# Web project's dependency graph is listed here.\n&quot;],[23,&quot;COPY global.json Directory.Build.props Directory.Packages.props ./\n&quot;],[24,&quot;COPY src/Shared/Shared.csproj                   src/Shared/\n&quot;],[25,&quot;COPY src/Domain/Domain.csproj                   src/Domain/\n&quot;],[26,&quot;COPY src/Application/Application.csproj         src/Application/\n&quot;],[27,&quot;COPY src/Infrastructure/Infrastructure.csproj   src/Infrastructure/\n&quot;],[28,&quot;COPY src/ServiceDefaults/ServiceDefaults.csproj src/ServiceDefaults/\n&quot;],[29,&quot;COPY src/Web/Web.csproj                         src/Web/\n&quot;],[30,&quot;\n&quot;],[31,&quot;RUN dotnet restore src/Web/Web.csproj\n&quot;],[32,&quot;\n&quot;],[33,&quot;# Now pull in the rest of the source and publish a framework-dependent build.\n&quot;],[34,&quot;# Self-contained publishing is avoided so we benefit from the slim runtime image.\n&quot;],[35,&quot;COPY src/ src/\n&quot;],[36,&quot;RUN dotnet publish src/Web/Web.csproj \\\n&quot;],[37,&quot;    --configuration ${BUILD_CONFIGURATION} \\\n&quot;],[38,&quot;    --no-restore \\\n&quot;],[39,&quot;    --output /app/publish \\\n&quot;],[40,&quot;    /p:UseAppHost=false\n&quot;],[41,&quot;\n&quot;],[42,&quot;# ---------- runtime --------------------------------------------------------\n&quot;],[43,&quot;FROM mcr.microsoft.com/dotnet/aspnet:${DOTNET_VERSION} AS runtime\n&quot;],[44,&quot;\n&quot;],[45,&quot;# Run as the pre-baked non-root user shipped in the aspnet image.\n&quot;],[46,&quot;USER $APP_UID\n&quot;],[47,&quot;WORKDIR /app\n&quot;],[48,&quot;\n&quot;],[49,&quot;# Kestrel listens on 8080 by default in .NET 8+ container images; make it\n&quot;],[50,&quot;# explicit so the contract is visible to orchestrators.\n&quot;],[51,&quot;ENV ASPNETCORE_HTTP_PORTS=8080 \\\n&quot;],[52,&quot;    ASPNETCORE_ENVIRONMENT=Production \\\n&quot;],[53,&quot;    DOTNET_RUNNING_IN_CONTAINER=true\n&quot;],[54,&quot;EXPOSE 8080\n&quot;],[55,&quot;\n&quot;],[56,&quot;COPY --from=build /app/publish ./\n&quot;],[57,&quot;\n&quot;],[58,&quot;ENTRYPOINT [\&quot;dotnet\&quot;, \&quot;transaction_monitoring_api.Web.dll\&quot;]&quot;]],&quot;file_abs_path&quot;:&quot;/Users/donprecious/Desktop/projects/interviews/hazonholding/transaction-monitoring-api/Dockerfile&quot;,&quot;repo_file_path&quot;:&quot;/Dockerfile&quot;,&quot;file_line_range&quot;:[1,58],&quot;guideline&quot;:&quot;https://docs.prismacloud.io/en/enterprise-edition/policy-reference/docker-policies/docker-policy-index/ensure-that-healthcheck-instructions-have-been-added-to-container-images&quot;,&quot;resource&quot;:&quot;/Users/donprecious/Desktop/projects/interviews/hazonholding/transaction-monitoring-api/Dockerfile.&quot;,&quot;description&quot;:null,&quot;short_description&quot;:null,&quot;check_result&quot;:{&quot;evaluated_keys&quot;:null,&quot;inspected_key&quot;:&quot;&quot;}}" />
+              <option name="platformCheckId" value="BC_DKR_2" />
+              <option name="suppressible" value="true" />
+              <option name="id" value="da8b2a06-f3f1-4611-93c4-1e28ddb5d19d" />
+              <option name="category" value="IAC" />
+              <option name="framework" value="DOCKERFILE" />
+              <option name="checkId" value="CKV_DOCKER_2" />
+              <option name="checkName" value="Ensure that HEALTHCHECK instructions have been added to container images" />
+              <option name="resultName" value="Ensure that HEALTHCHECK instructions have been added to container images" />
+              <option name="popupTitle" value="Ensure that HEALTHCHECK instructions have been added to container images" />
+              <option name="resource" value="$PROJECT_DIR$/Dockerfile." />
+              <option name="lineRange">
+                <Range>
+                  <option name="end" value="58" />
+                  <option name="start" value="1" />
+                </Range>
+              </option>
+              <option name="fileDetails">
+                <ScanResultFileDetails>
+                  <option name="absolutePath" value="$PROJECT_DIR$/Dockerfile" />
+                  <option name="relativePath" value="/Dockerfile" />
+                  <option name="fileName" value="Dockerfile" />
+                  <option name="extension" value="" />
+                </ScanResultFileDetails>
+              </option>
+            </ScanResult>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="summary">
+      <ScanSummary>
+        <option name="failed" value="3" />
+      </ScanSummary>
+    </option>
+  </component>
+</project>

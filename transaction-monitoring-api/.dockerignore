@@ -1,0 +1,44 @@
+# Keep the build context lean: only what `dotnet restore` + `dotnet publish`
+# need should end up inside the image build.
+
+# Build + IDE output
+**/bin/
+**/obj/
+artifacts/
+**/.vs/
+**/.idea/
+**/.vscode/
+
+# Tests & local-only projects (the Web image does not need them)
+tests/
+**/TestResults/
+
+# Source control / CI
+.git/
+.github/
+.gitignore
+.gitattributes
+
+# Local Docker artefacts & compose files (avoid recursive copies)
+Dockerfile
+Dockerfile.*
+.dockerignore
+docker-compose*.yml
+docker-compose*.yaml
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+*.swp
+
+# Docs
+.doc/
+README.md
+**/*.md
+
+# Aspire / devcontainer local config
+.aspire/
+.devcontainer/
+.qodo/
